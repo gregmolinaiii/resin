@@ -1,0 +1,7 @@
+# SYNTHETIC. Arrhenius viscosity with Ea = 45000 J/mol and 800 mPa·s at 25 °C. Invented for the example.
+temperature_C,viscosity_mPa_s
+25,800
+35,443.8657469
+45,255.5619263
+55,152.1784751
+65,93.43862957

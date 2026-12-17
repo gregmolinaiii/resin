@@ -1,0 +1,4 @@
+synthetic: true
+note: Measured composition. Includes a temperature outside the viscosity series.
+exposures_mJ_per_cm2: [40]
+temperatures_C: [30, 80]

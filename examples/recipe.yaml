@@ -1,0 +1,24 @@
+synthetic: true
+note: Invented formulation and invented optical coefficients for exercising the predictor. These values are synthetic.
+name: synthetic-example
+wavelength_nm: 405
+layer_thickness_um: 50
+density_g_per_cm3: 1.12
+components:
+  - name: oligomer
+    role: oligomer
+    wt_percent: 60
+  - name: diluent
+    role: diluent
+    wt_percent: 37.75
+  - name: photoinitiator
+    role: photoinitiator
+    wt_percent: 2
+    specific_absorbance_per_wt_percent_per_um: 0.002
+  - name: absorber
+    role: absorber
+    wt_percent: 0.2
+    specific_absorbance_per_wt_percent_per_um: 0.02
+  - name: inhibitor
+    role: inhibitor
+    wt_percent: 0.05
