@@ -1,0 +1,23 @@
+synthetic: true
+note: Invented query. Absorber weight percent rises by 0.2 at the expense of the diluent.
+recipe:
+  components:
+    - name: oligomer
+      role: oligomer
+      wt_percent: 60
+    - name: diluent
+      role: diluent
+      wt_percent: 37.55
+    - name: photoinitiator
+      role: photoinitiator
+      wt_percent: 2
+    - name: absorber
+      role: absorber
+      wt_percent: 0.4
+    - name: inhibitor
+      role: inhibitor
+      wt_percent: 0.05
+exposures_mJ_per_cm2: [40, 500]
+layer_thicknesses_um: [50]
+overcure_targets_um: [20]
+temperatures_C: [30, 80]

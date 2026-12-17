@@ -1,0 +1,7 @@
+# SYNTHETIC. Jacobs curve with Dp = 100 µm and Ec = 10 mJ/cm². Invented for the example.
+exposure_mJ_per_cm2,cure_depth_um
+20,69.31471806
+40,138.6294361
+80,207.9441542
+160,277.2588722
+320,346.5735903
